@@ -298,21 +298,15 @@ Each run writes to `outputs/<exp_name>/`:
 If you find UNISON useful in your research, please consider citing our EMNLP 2026 paper:
 
 ```bibtex
-@inproceedings{li-etal-2026-unison,
-  title     = "{UNISON}: A Unified Sound Generation and Editing Framework via Deep {LLM} Fusion",
-  author    = "Li, Zhaoqing and Xu, Haoning and Su, Jingran and Liu, Yaofang and Rao, Zhefan and
-               Wang, Huimeng and Deng, Jiajun and Wang, Tianzi and Jin, Zengrui and Liu, Rui and
-               Che, Haoxuan and Liu, Xunying",
-  editor    = "Lee, Hung-Yi and Dev, Sunipa and Li, Junyi Jessy and Elliott, Desmond",
-  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
-  month     = oct,
-  year      = "2026",
-  address   = "Budapest, Hungary",
-  publisher = "Association for Computational Linguistics",
-  url       = "https://aclanthology.org/2026.emnlp-main.2015/",
-  doi       = "10.18653/2026.emnlp-main.2015",
-  pages     = "45902--45922",
-  ISBN      = "979-8-89176-459-0"
+@inproceedings{li2026unison,
+  title     = {{UNISON}: A Unified Sound Generation and Editing Framework via Deep {LLM} Fusion},
+  author    = {Li, Zhaoqing and Xu, Haoning and Su, Jingran and Liu, Yaofang and
+               Rao, Zhefan and Wang, Huimeng and Deng, Jiajun and Wang, Tianzi and
+               Jin, Zengrui and Liu, Rui and Che, Haoxuan and Liu, Xunying},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages     = {45902--45922},
+  year      = {2026},
+  doi       = {10.18653/2026.emnlp-main.2015}
 }
 ```
 
