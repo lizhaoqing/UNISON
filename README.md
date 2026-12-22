@@ -1,9 +1,13 @@
 # UNISON
 
+Official implementation of the **EMNLP 2026** paper **"[UNISON: A Unified Sound Generation and Editing Framework via Deep LLM Fusion](https://aclanthology.org/2026.emnlp-main.2015/)"**.
+
 **UNISON** is a unified latent flow-matching framework for speech generation, sound generation, and audio-scene/speech-in-scene editing — all within a single model and a single set of weights.
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2605.31530"><img src="https://img.shields.io/badge/arXiv-Paper-B31B1B.svg" alt="arXiv Paper"></a>
+  <a href="https://aclanthology.org/2026.emnlp-main.2015/"><img src="https://img.shields.io/badge/EMNLP_2026-Paper-0052CC.svg" alt="EMNLP 2026 Paper"></a>
+  &nbsp;
+  <a href="https://arxiv.org/abs/2605.31530"><img src="https://img.shields.io/badge/arXiv-2605.31530-B31B1B.svg" alt="arXiv Paper"></a>
   &nbsp;
   <a href="https://github.com/lizhaoqing/UNISON"><img src="https://img.shields.io/badge/GitHub-Code-blue?logo=GitHub&style=flat-square" alt="GitHub Code"></a>
   &nbsp;
@@ -291,14 +295,24 @@ Each run writes to `outputs/<exp_name>/`:
 
 ## Citation
 
+If you find UNISON useful in your research, please consider citing our EMNLP 2026 paper:
+
 ```bibtex
-@article{li2026unison,
-  title   = {UNISON: A Unified Sound Generation and Editing Framework via Deep LLM Fusion},
-  author  = {Li, Zhaoqing and Xu, Haoning and Su, Jingran and Liu, Yaofang and Rao, Zhefan and
-             Wang, Huimeng and Deng, Jiajun and Wang, Tianzi and Jin, Zengrui and Liu, Rui and
-             Che, Haoxuan and Liu, Xunying},
-  journal = {arXiv preprint arXiv:2605.31530},
-  year    = {2026}
+@inproceedings{li-etal-2026-unison,
+  title     = "{UNISON}: A Unified Sound Generation and Editing Framework via Deep {LLM} Fusion",
+  author    = "Li, Zhaoqing and Xu, Haoning and Su, Jingran and Liu, Yaofang and Rao, Zhefan and
+               Wang, Huimeng and Deng, Jiajun and Wang, Tianzi and Jin, Zengrui and Liu, Rui and
+               Che, Haoxuan and Liu, Xunying",
+  editor    = "Lee, Hung-Yi and Dev, Sunipa and Li, Junyi Jessy and Elliott, Desmond",
+  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  month     = oct,
+  year      = "2026",
+  address   = "Budapest, Hungary",
+  publisher = "Association for Computational Linguistics",
+  url       = "https://aclanthology.org/2026.emnlp-main.2015/",
+  doi       = "10.18653/2026.emnlp-main.2015",
+  pages     = "45902--45922",
+  ISBN      = "979-8-89176-459-0"
 }
 ```
 
